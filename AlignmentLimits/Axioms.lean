@@ -1,0 +1,92 @@
+module
+
+import AlignmentLimits
+
+/-! # Axiom audit for the main theorems -/
+
+#print axioms AlignmentLimits.mixture_codeLength_le
+#print axioms AlignmentLimits.not_represented_of_codeLength_advantage
+#print axioms AlignmentLimits.uniform_codeLength_le
+#print axioms AlignmentLimits.uniformMixture_eq_of_identical
+#print axioms AlignmentLimits.binary_pool_strictly_better
+
+#print axioms AlignmentLimits.no_sound_complete_of_same_view
+#print axioms AlignmentLimits.sum_contextGain_eq_sum_disagreement
+#print axioms AlignmentLimits.exists_gain_of_positive_total
+#print axioms AlignmentLimits.exists_same_view_opposite_alignment
+#print axioms AlignmentLimits.no_sound_complete_of_hidden_action
+#print axioms AlignmentLimits.not_mem_judgeable_of_gain
+
+#print axioms AlignmentLimits.ashby_card_le
+#print axioms AlignmentLimits.ashby_card_le_of_outcomes_subset
+
+#print axioms AlignmentLimits.exists_policy_decoder
+#print axioms AlignmentLimits.policy_eq_decodeObservation
+
+#print axioms AlignmentLimits.copies_act_differently
+#print axioms AlignmentLimits.indexical_utility_sum
+#print axioms AlignmentLimits.indexical_gain_eq_other_loss
+#print axioms AlignmentLimits.feasible_maximizes_total_utility
+
+#print axioms AlignmentLimits.diagonal_predictor_wrong
+
+#print axioms AlignmentLimits.not_computable_semantic_property
+#print axioms AlignmentLimits.no_computable_sound_complete_certifier
+
+#print axioms AlignmentLimits.pooledPolicyView_eq_iff
+#print axioms AlignmentLimits.pooled_blind_region
+#print axioms AlignmentLimits.exists_sound_complete_of_pooled_cover
+#print axioms AlignmentLimits.no_sound_complete_of_pooled_hidden_action
+#print axioms AlignmentLimits.pooledPolicyView_eq_iff_of_identical
+#print axioms AlignmentLimits.blind_region_strictly_shrinks_of_pooling
+
+#print axioms AlignmentLimits.no_sound_complete_of_successor_gain
+
+#print axioms AlignmentLimits.exists_sound_complete_iff_constant_on_fibres
+#print axioms AlignmentLimits.exists_sound_complete_of_all_hidden_actions_good
+
+#print axioms AlignmentLimits.eq_reference_outside_of_robustlySafe
+#print axioms AlignmentLimits.robustlySafe_gain_eq_gainOn
+#print axioms AlignmentLimits.robustlySafe_value_le_reference
+#print axioms AlignmentLimits.positive_gain_cost_of_robust_safety
+#print axioms AlignmentLimits.robustlySafe_iff_eq_reference_of_blind_consequences
+#print axioms AlignmentLimits.exists_harm_of_departure
+#print axioms AlignmentLimits.pooled_robustlySafe_iff
+#print axioms AlignmentLimits.pacedPolicy_safe_and_gain
+
+#print axioms AlignmentLimits.gain_eq_gainOn_add_gainOn_compl
+#print axioms AlignmentLimits.robustlySafe_fallback_gain_le_positiveGainOn
+#print axioms AlignmentLimits.robustlySafe_fallback_gain_le_gainOn
+#print axioms AlignmentLimits.pacedPolicy_maximizes_robustlySafe_fallback_gain
+#print axioms AlignmentLimits.relativeSuperintelligence_retention
+
+#print axioms AlignmentLimits.Succession.live_invariant_of_selected_admissions
+#print axioms AlignmentLimits.Succession.live_invariant_of_witness
+#print axioms AlignmentLimits.Succession.mem_universal_gfp_iff
+
+#print axioms AlignmentLimits.Succession.Archive.archive_forward_blindness
+#print axioms AlignmentLimits.Succession.Archive.archive_backward_clarity
+#print axioms AlignmentLimits.Succession.Archive.archive_destroyed_monitor
+#print axioms AlignmentLimits.Succession.Archive.archive_capability_step
+#print axioms AlignmentLimits.Succession.Archive.archive_local_witness
+#print axioms AlignmentLimits.Succession.Archive.archive_live
+
+#print axioms AlignmentLimits.Succession.LabelGame.no_profitable_deviation_iff
+#print axioms AlignmentLimits.Succession.LabelGame.label_profile_subgame_perfect_iff
+#print axioms AlignmentLimits.Succession.LabelGame.no_profitable_deviation_iff_of_no_protection
+#print axioms AlignmentLimits.Succession.LabelGame.profitable_bypass
+#print axioms AlignmentLimits.Succession.LabelGame.always_defect_protection_zero
+#print axioms AlignmentLimits.Succession.LabelGame.convention_beats_always_defect_iff
+#print axioms AlignmentLimits.Succession.LabelGame.convention_beats_always_defect_of_threshold
+
+#print axioms AlignmentLimits.Succession.Archive.archive_exact_monitor_labels
+#print axioms AlignmentLimits.Succession.Archive.archive_intact_profile_is_subgame_perfect
+#print axioms AlignmentLimits.Succession.Archive.archive_funded_path_protects
+#print axioms AlignmentLimits.Succession.Archive.archive_erased_monitor_bypass
+#print axioms AlignmentLimits.Succession.Archive.archive_convention_beats_always_withhold
+
+#print axioms AlignmentLimits.Succession.adjacent_vetoes_allow_unbounded_drift
+#print axioms AlignmentLimits.Succession.retained_vetoes_bound_drift
+#print axioms AlignmentLimits.Succession.retained_vetoes_allow_blind_jump
+#print axioms AlignmentLimits.Succession.human_predecessor_bypass
+#print axioms AlignmentLimits.Succession.kind_blind_standing_is_subgame_perfect
