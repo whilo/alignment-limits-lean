@@ -53,6 +53,9 @@ import AlignmentLimits
 #print axioms AlignmentLimits.exists_harm_of_departure
 #print axioms AlignmentLimits.pooled_robustlySafe_iff
 #print axioms AlignmentLimits.pacedPolicy_safe_and_gain
+#print axioms AlignmentLimits.twoStage_certified_gain_collapse
+#print axioms AlignmentLimits.twoStage_certified_gain_restoration
+#print axioms AlignmentLimits.blind_risk_gain_frontier
 
 #print axioms AlignmentLimits.gain_eq_gainOn_add_gainOn_compl
 #print axioms AlignmentLimits.robustlySafe_fallback_gain_le_positiveGainOn

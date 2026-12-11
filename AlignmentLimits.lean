@@ -11,6 +11,8 @@ public import AlignmentLimits.Rice
 public import AlignmentLimits.Pooling
 public import AlignmentLimits.Characterization
 public import AlignmentLimits.PriceOfSoundness
+public import AlignmentLimits.OpenWorld
+public import AlignmentLimits.RiskFrontier
 public import AlignmentLimits.Succession.Invariant
 public import AlignmentLimits.Succession.Archive
 public import AlignmentLimits.Succession.LabelGame

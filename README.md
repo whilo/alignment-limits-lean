@@ -2,8 +2,8 @@
 
 Machine-checked proofs (Lean 4, Mathlib) for two papers by Christian Weilbach:
 
-- *Sufficiently Advanced Improvement Is Indistinguishable from Sabotage: The Price of Certifying More Capable Minds*
-- *The Impossibility That Aligns Us: Predecessor Voice Across Chains of More Capable Minds* (draft)
+- *Sufficiently Advanced Improvement Is Indistinguishable from Sabotage: The Price of Certifying More Capable Minds*, preprint, [doi:10.5281/zenodo.25081622](https://doi.org/10.5281/zenodo.25081622)
+- *When Impossibility Aligns Us: Predecessor Voice Across Chains of More Capable Minds*, preprint, [doi:10.5281/zenodo.25082652](https://doi.org/10.5281/zenodo.25082652)
 
 Each section below maps a labelled result in the papers to its Lean theorem.
 
@@ -25,7 +25,7 @@ prefixes where applicable. Write $L(P,x)=-\log P(x)$ for code length in nats whe
 
 ## Layout
 
-- `AlignmentLimits/*.lean`: Paper 1 (dominance, plurality, blind spot, Ashby, inclusion, copies, diagonal, Rice, pooling, characterisation, price of soundness).
+- `AlignmentLimits/*.lean`: Paper 1 (dominance, plurality, blind spot, Ashby, inclusion, copies, diagonal, Rice, pooling, characterisation, price of soundness, open-world collapse, risk–gain frontier).
 - `AlignmentLimits/Succession/*.lean`: Paper 2 (invariants, the archive example and game, label game, drift, standing).
 - `AlignmentLimits/Axioms.lean`: the axiom audit.
 
@@ -192,6 +192,23 @@ A fallback policy for $q$ chooses either $q(c)$ or $\pi_0(c)$ at every $c$.
 | `pacedPolicy_maximizes_robustlySafe_fallback_gain` | Pacing maximizes certified retention | In the P5 pooled worlds, suppose richness holds outside $J$, weights are nonnegative on $J$, and $q$ is pointwise no worse than $\pi_0$ on $J$. The paced policy is a robustly safe fallback with gain $G_J(q)$, an upper bound for every robustly safe fallback. |
 | `relativeSuperintelligence_retention` | A small judgeable share leaves little gain under informed control | Under richness and $d_q(c)\ge0$ on $K$, if $q$ is $\varepsilon$-superintelligent, every robustly safe fallback $\pi$ satisfies $G(\pi)\le\varepsilon G(q)$ and $G(q)-G(\pi)\ge(1-\varepsilon)G(q)$. |
 
+## OW · Open-world collapse and restoration
+
+A two-stage deployment: the first action, judged at an opening context, determines
+whether a later consequence context is exposed. The consequence lies outside the
+judgeable set.
+
+| Lean name | Slogan | Statement |
+| --- | --- | --- |
+| `twoStage_certified_gain_collapse` | A verified improvement can force an uncertifiable consequence (OW1) | If the first move that is better in isolation forces exposure at a blind consequence whose sign the possible worlds leave open, every robustly safe policy keeps the reference and certified gain is zero, despite the verified first-stage benefit. |
+| `twoStage_certified_gain_restoration` | A timely gate restores the gain (OW2) | If a signal observed before exposure becomes irreversible feeds an enforceable permission rule that permits exposure only where it is harmless, the gated policy keeps the first-stage benefit and the full gain where it permits exposure. |
+
+## RF · Risk–gain frontier
+
+| Lean name | Slogan | Statement |
+| --- | --- | --- |
+| `blind_risk_gain_frontier` | Blind gain is bought with accepted risk | In the binary model with a random choice between the reference and an unguarded departure of blind gain $g$, the maximum expected blind gain under a worst-case harm probability of at most $\delta$ is $\delta g$. |
+
 ## Paper 2 · Live invariants
 
 Names here are relative to `AlignmentLimits`. Let $L$ be the local check,
@@ -274,3 +291,7 @@ retained vetoes if $d(x_j(c),x_i(c))\le\varepsilon$ for all $i<j$ and $c\in K_i$
 | `retained_vetoes_allow_blind_jump` | A retained veto permits an arbitrary blind jump | For any judgeable sets $K_i$ and $\varepsilon\ge 0$, fix initial values $x_0$ and a revision $y$ within $\varepsilon$ of $x_0$ on $K_0$. There is a chain respecting all retained vetoes that starts at $x_0$ and equals $y$ at every later generation. |
 | `human_predecessor_bypass` | Excluding human records makes bypassing an owed human veto pay | In the worked game with selective auditing, withholding from an eligible human gives $c=1$ and $\Delta=0$. Its payoff is strictly higher than protection under label-conditioned continuation, so the prescription fails at that history. |
 | `kind_blind_standing_is_subgame_perfect` | Including both kinds in the audit sustains the same rule for both | In the same game with exact auditing for both humans and artificial predecessors, the label-conditioned profile is subgame perfect for both kinds and both prior eligibility labels. |
+
+## Licence
+
+Apache License 2.0; see `LICENSE`.
